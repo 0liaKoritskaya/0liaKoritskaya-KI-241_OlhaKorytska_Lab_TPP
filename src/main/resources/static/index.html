@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080e11">
+  <title>Mercedes Team Hub · ЛР №3</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="hero-banner">
+      <div class="hero-copy">
+        <p class="eyebrow">Лабораторна робота №3 · JDBC</p>
+        <h1>Mercedes Team Hub</h1>
+        <p id="database-status" role="status">Перевіряємо PostgreSQL…</p>
+      </div>
+    </header>
+
+    <nav id="table-nav" aria-label="Таблиці"></nav>
+    <p id="operation-status" role="status">Завантажуємо таблиці…</p>
+
+    <div id="workspace" class="workspace" hidden>
+      <section class="panel" aria-labelledby="table-title">
+        <h2 id="table-title"></h2>
+        <div class="table-scroll">
+          <table id="records">
+            <thead></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p id="empty-table" hidden>У цій таблиці ще немає записів.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="form-title">
+        <h2 id="form-title">Новий запис</h2>
+        <form id="record-form">
+          <div id="record-fields"></div>
+          <div class="form-actions">
+            <button type="submit" class="primary">Зберегти</button>
+            <button id="cancel-edit" type="button" hidden>Скасувати</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
